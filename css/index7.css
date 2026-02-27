@@ -1,0 +1,147 @@
+*{
+    margin:0px auto;
+    padding:0px;
+}
+
+header{
+    width:1200px;
+    height:100px;
+    background-color:rgb(149, 238, 238);
+    position:relative;
+    top:50px;
+    z-index:1;
+}
+section{
+    width:1200px;
+    position:relative;
+    height:500px;
+    background-color:beige;
+}
+footer{
+    width:1200px;
+    height:100px;
+    background-color:rgb(220, 194, 245)
+}
+
+.main{
+    position:absolute;
+    right:200px;
+    top:30px;
+    
+}
+.main>li>a{
+    width:100%;
+    height:50px;
+    display:flex;
+    background-color:rgb(214, 175, 175);
+    color:black;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+}
+
+#layer-popup{
+    width:500px;
+    height:300px;
+    position:absolute;
+    border:5px solid black;
+    padding-top:50px;
+    top:50%;
+    left:50%;
+    background-color:white;
+    font-size:12px;
+    text-align:center;
+    transform:translate(-50%,-50%);
+}
+#layer-wrap.active{
+    display:block;
+}
+#layer-wrap{
+    display:none;
+    position:absolute;
+    background-color:rgba(0,0,0,0.5);
+    width:100%;
+    height:100%;
+    z-index:3;
+}
+.main>li{
+    float:left;
+    width:150px;
+}
+li{
+    list-style-type:none;
+    
+}
+.sub{
+    display:none;
+}
+
+.sub>li{
+    width:150px;
+}
+.sub>li>a{
+    width:100%;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-decoration:none;
+    color:black;
+    background-color:rgb(214, 175, 175);
+}
+
+.main>li:hover>a{
+    background-color:rgb(255, 0, 0);
+    color:white;
+}
+
+.sub>li:hover>a{
+    background-color:rgb(184, 163, 163);
+    color:white;
+}
+
+.contents{
+    width:400px;
+    height:200px;
+    position:relative;
+    background-color:blanchedalmond;
+    float:left;
+}
+.contents>div{
+    clear:both;
+    position:absolute;
+    width:100%;
+    height:150px;
+    top:40px;
+    font-size:15px;
+}
+.tap>li{
+    float:left;
+    width:100px;
+    
+}
+
+.tap>li>a{
+    align-items:center;
+    text-justify:center;
+    width:100%;
+    display:flex;
+}
+.on-click{
+    background-color:blanchedalmond;
+    color:aquamarine;
+}
+#gallery{
+    display:none;
+    background-color:rgb(177, 138, 80);
+}
+.imgs{
+    width:1200px;
+    height:300px;
+    position:relative;   
+}
+.imgs>img{
+    width:100%;
+    left:0px;
+    position:absolute;
+}
